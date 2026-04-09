@@ -1,0 +1,6 @@
+Server:  dns.google
+Address:  8.8.8.8
+
+maurya.dxvvth8.mongodb.net	text =
+
+	"authSource=admin&replicaSet=atlas-uv4msr-shard-0"
